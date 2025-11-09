@@ -1,0 +1,25 @@
+i created a react website.. with two pages upload page and the report page...such that the user uploads a video refers to a mental interview session and such that the video will consist of a person speaking or answering the questions in the mental session... such that the video after uploaded is used a query or parameter in an api post request such that the report is fetched and then presented in the report page...
+
+
+it works with the help of a python backend... where the python uses fastapi post request to retrieve the uploaded video in the react frontend and then uses it to predict various multimodal emotions by the following...
+	
+	*Whisper for retrieving the speech..
+	*speech emotion using speechbrain library
+	*text emotion using distilbert
+	*facial emotion using DeepFace
+
+Such that all the result of the prediction of this emotions and the conversation of the person in the video is then used to generate a report using a llama model that ive finetuned on the mental health pdf data about emotions..
+
+then the report content is sent via post request and then fetched in the react frontend... and then presented to the user...
+
+
+the tools that ive used are as follows...:
+
+	*ReactJS
+	*Fast API 
+	*Whisper and torchaudio	
+	*DeepFace
+	*Langchain for using local finetuned llama model and prompt engineering
+	*SpeechBrain
+	*Transformers(distilled BERT)
+	*torch

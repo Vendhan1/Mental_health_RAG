@@ -1,0 +1,26 @@
+I have trained a llama 3.2 1b model using synthetic data generated using a mental health pdf and then deployed it in ollama... 
+
+Synthetic data generation:
+	*I have created synthetic data using a mental health pdf as source..
+	*where I used docling api to retrieve important info from the pdf source..
+	* then I created various chunks of data using hybrid chunker
+	*then contextualized the chunks and then passed the contextualised chunks to a llm to generate synthetic data which consist of two or more question-answer pair for each contextualised chunks.. then saved all the data in a json file...  
+
+Training:
+	*I then loaded the json data,
+	*I used "meta-llama/Llama-3.2-1B" as the base model ..
+	*used lora(low rank adaptation) for finetuning the model..
+	*used the SFT(super finetined trainer) for training the base-model
+	*then I saved the model as complete checkpoint.
+	* then deployed using ollama..
+	* Then I tested the finetuned model in the langflow local server by using chat input node, ollama node, chat output node.. and simulated a chat envirmonment...
+tools used:
+	*docling 
+	*completion for stream data viewing
+	*hybridchunker
+	*colorama for terminal coloured output
+	*llama3.2 1b
+	*ollama
+	*SFT
+	*Lora
+	*langflow

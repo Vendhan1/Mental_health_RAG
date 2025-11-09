@@ -1,0 +1,34 @@
+i have created a flutter app with the ui consisting of 13 pages... where the app lets the user to create customized courses based on the prompt user enters... where the prompt is of two types..a manual search and an ai search where the manual search lets the user to enter users interested domain of the course, specifics he/ger is interested to learn within the domain.. and then depth the user decides to explore and then the AI search in which the user attempts to provide a single prompt consisting his/her interest..its a highly minimal and user friendly ui...then all the data is sent in json format to the python backend..i used provider for state management and data exchange across the pages...its also lets users to save the courses in the courses directory...this is all done in android studio...
+
+the backend is a python backend... where the python firstly connects with the flutter using a websocket connection.. such that the python backend starts the server using websocket establishing two way connection between the flutter and the python backend...firstly the flutter sends the user prompt which consists of the details required to create the course.. it may either be a response of the manual or the ai search..after listening to the flutter response.. the details of the course is then used to create a roadmap of topics and subtopics..   then its time to create the course... the course content created by curation of:
+		
+		* Web scrapped data using beautifullsoup of top 3 urls based on the topics and subtopics and googlesearch api..
+		*summarization of top youtube videos in the net using youtube transcript api and googlesearch api...
+
+all being curated and then presented via gpt-4 pipeline for course formation...
+
+then the curated course is then sent to the flutter as json... such that flutter processes the json data and then use it to provide to course to the user and even lets them to save it in the courses directory...
+
+
+the tools used here are the following:
+
+	*Flutter,
+	*Provider,
+	*Python,
+	*WebSocket,
+	*Gpt-4 api,
+	*youtube transcript api,
+	*beautifull soup,
+	*asynchio,
+	*nltk,
+
+
+
+
+
+
+
+
+
+
+ 
